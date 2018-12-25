@@ -1,0 +1,2 @@
+## Snowstone Ore
+this blueish-white ore is unlike any other. while others drop things like diamonds, iron, gold, this drops, ... A snowball?! ah yes, but not any old snowball. From eons of being weighted by the world above, it has become harder and heavier. Almost like a fake. Its so heavy, in fact, you cant seem to pick it up high enough to throw it. In honour of its attributes, you call it, a fake snowball.
